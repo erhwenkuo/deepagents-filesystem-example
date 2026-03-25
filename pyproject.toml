@@ -1,0 +1,14 @@
+[project]
+name = "deepagents-filesystem-example"
+version = "0.1.0"
+description = "Deep Agents Virtual Filesystem Example - AI Sales Assistant with multi-backend storage"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "deepagents",
+    "langchain-anthropic",
+    "langgraph",
+    "boto3",
+    "python-dotenv",
+    "langchain-openai>=1.1.12",
+]
