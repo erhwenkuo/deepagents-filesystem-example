@@ -146,7 +146,14 @@ cp .env.example .env
 
 # 4. Seed data and run
 python seed.py
+
+# 5. There are two way to run this agent
+
+# 5.1 Simple way (just run one-time and check the result in "worksapce/" folder)
 python main.py
+
+# 5.2 Via Agent Terminal UI (you can ask more question interactively)
+python agent_cli.py
 ```
 
 MinIO console is available at http://localhost:9001 (login: `minioadmin`/`minioadmin`).
@@ -189,6 +196,7 @@ The agent will:
 ```
 .
 ├── main.py                  # Agent entry point
+├── agent_cli.py             # Agent entry point via terminal UI
 ├── seed.py                  # Seed data initialization
 ├── backends/
 │   ├── sqlite_backend.py    # SQLite -> virtual filesystem backend

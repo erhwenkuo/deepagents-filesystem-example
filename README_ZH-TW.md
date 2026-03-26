@@ -147,7 +147,14 @@ cp .env.example .env
 
 # 4. 初始化資料並執行
 python seed.py
+
+# 5. 有兩種方法來運行此代理
+
+# 5.1 簡單方法（只需運行一次，然後在 "workspace/" 資料夾中查看結果）
 python main.py
+
+# 5.2 透過 Agent 終端使用者介面（您可以互動式地提出更多問題）
+python agent_cli.py
 ```
 
 MinIO 管理介面可在 http://localhost:9001 存取（帳號：`minioadmin`／密碼：`minioadmin`）。
@@ -190,6 +197,7 @@ Agent 將會：
 ```
 .
 ├── main.py                  # Agent 主程式入口
+├── agent_cli.py             # Agent 主程式入口 (使用 terminal UI)
 ├── seed.py                  # 種子資料初始化腳本
 ├── backends/
 │   ├── sqlite_backend.py    # SQLite -> 虛擬檔案系統後端
